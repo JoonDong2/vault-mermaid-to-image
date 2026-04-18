@@ -1,0 +1,9 @@
+{
+  "id": "mermaid-to-image",
+  "name": "Mermaid to Image",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Converts the Mermaid code block into an SVG image and inserts it below the code block. Upon re-execution, it deletes the existing image and performs a full re-conversion.",
+  "author": "plus",
+  "isDesktopOnly": true
+}
